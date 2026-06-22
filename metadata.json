@@ -1,0 +1,8 @@
+{
+  "name": "AI SEO Auditor",
+  "description": "An intelligent full-stack website audit tool that analyzes page content, title tags, meta descriptions, headings, image alt attributes, links, page speed, and mobile friendliness using Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
